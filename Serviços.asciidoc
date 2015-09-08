@@ -1,0 +1,10 @@
+A pasta de serviços é direcionada para armazenamento dos scripts relacionados aos serviços oferecidos pela rede social. A pasta contém um arquivo menu.php que serve justamente para o usuário escolher um serviço a ser requisitado.
+
+Ainda dentro da pasta de serviço ela contém outras pastas para os scripts de CADA SERVIÇO. Ex: uma pasta para o serviço de requisição do comprovante de matrícula, outro para o de inserção de atividades complementares, etc...
+
+No momento a pasta serviço contém as seguinte pastas:
+
+atividadecomp - Administrada por Renan, Bianca, Pedro e Washington
+admin - Administrada por Renan, Bianca, Pedro e Washington
+
+Mais pastas de serviços específicos serão criadas à medida que os serviços forem implementados na rede.
