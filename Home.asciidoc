@@ -1,1 +1,3 @@
 Bem vindo à wiki do FollowEdu!
+
+Se você é um desenvolvedor e acabou de entrar na página de gerenciamento do FollowEdu talvez você queira dar uma lida nos documentos explicando como configurar a rede em sua máquina e na explicação sobre a pasta "servicos".
