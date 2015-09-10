@@ -1,0 +1,2 @@
+Software - Tabela
+Hardware  - Tabela
